@@ -1,0 +1,180 @@
+2026.06.01 23:17:30 INFO  Started: Metals version 1.6.7 in folders '/Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges' for client Visual Studio Code 1.112.0.[0m
+2026.06.01 23:17:30 INFO  Memory monitor started[0m
+2026.06.01 23:17:31 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.06.01 23:17:31 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Conection.java. Using fallback presentation compiler.[0m
+2026.06.01 23:17:31 WARN  no build tool detected in workspace '/Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. [0m
+2026.06.01 23:17:31 WARN  Build server is not auto-connectable.[0m
+2026.06.01 23:17:31 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Conection.java[0m
+2026.06.01 23:17:33 INFO  time: code lens generation in 1.22s[0m
+2026.06.01 23:17:59 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java[0m
+2026.06.01 23:17:59 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:17:59 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:00 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+Jun 01, 2026 11:18:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+2026.06.01 23:17:59 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+Jun 01, 2026 11:18:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 10
+2026.06.01 23:18:00 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:01 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:01 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:03 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:10 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:10 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:10 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:11 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:11 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:11 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:11 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:11 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:11 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:11 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:12 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:12 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:12 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:12 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:12 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:12 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:12 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:13 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:13 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:13 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:13 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:14 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:15 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:15 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java[0m
+2026.06.01 23:18:15 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:15 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:15 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:15 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:15 WARN  Running javac-semanticdb failed for file:///Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Output:
+[0m
+2026.06.01 23:18:15 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java[0m
+2026.06.01 23:18:15 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:15 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:15 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:15 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:16 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:15 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:16 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java[0m
+2026.06.01 23:18:16 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:17 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:22 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:22 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:22 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:22 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:22 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java[0m
+2026.06.01 23:18:22 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:23 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:22 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:23 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:23 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:23 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:24 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:24 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java[0m
+2026.06.01 23:18:24 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:24 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:24 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:25 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java[0m
+2026.06.01 23:18:24 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:24 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:25 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+Jun 01, 2026 11:18:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 106
+2026.06.01 23:18:24 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:25 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:25 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:25 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:25 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:26 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java[0m
+2026.06.01 23:18:25 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:26 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:25 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:25 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:26 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:27 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:27 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:27 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:27 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:27 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:27 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:27 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:28 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:28 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java[0m
+2026.06.01 23:18:28 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:28 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/prog2.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:28 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java[0m
+2026.06.01 23:18:28 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:28 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:28 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:28 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:28 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:29 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:29 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:35 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:35 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:35 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java[0m
+Jun 01, 2026 11:18:35 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 156
+2026.06.01 23:18:35 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:35 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:35 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:35 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:35 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:36 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:36 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:36 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:37 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:37 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:37 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:37 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:39 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:39 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:39 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:39 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:39 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:40 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:40 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:40 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:40 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:40 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:40 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:40 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:40 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:40 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:40 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:41 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:41 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:41 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:41 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:41 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:41 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:41 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:41 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:42 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:42 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:42 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:42 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:42 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:42 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:43 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:42 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:43 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:43 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:43 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:43 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:43 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:43 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:43 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:44 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:44 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:44 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:44 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:44 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:44 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:44 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:45 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:45 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:45 WARN  no build target for: /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java[0m
+2026.06.01 23:18:45 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
+2026.06.01 23:18:45 INFO  no build target found for /Users/sergiorodrigo/Documents/GitHub/srodrigo23/code-challenges/java-tricks/src/uva/Coneccion.java. Using fallback presentation compiler.[0m
